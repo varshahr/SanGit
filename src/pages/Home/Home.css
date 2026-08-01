@@ -1,0 +1,259 @@
+/* ===========================
+   Home Page
+=========================== */
+
+.home {
+  padding: 20px;
+  background: var(--background);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+/* ===========================
+   Hero Banner
+=========================== */
+
+.banner {
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--accent)
+  );
+  padding: 70px 20px;
+  border-radius: 18px;
+  margin-bottom: 35px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 35px var(--shadow);
+}
+
+/* ===========================
+   Feature Section
+=========================== */
+
+.feature-container {
+  width: 100%;
+  max-width: 1050px;
+  margin: -30px auto 30px;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+
+  background: rgba(30, 41, 59, 0.85);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+.feature-carousel {
+  width: 100%;
+  position: relative;
+}
+
+/* ===========================
+   Feature Cards
+=========================== */
+
+.feature-card {
+  background: var(--surface);
+
+  color: var(--text-primary);
+
+  padding: 1.5rem;
+
+  margin: 0 10px;
+
+  border-radius: 18px;
+
+  height: 350px;
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  justify-content: flex-end;
+
+  align-items: center;
+
+  background-size: cover;
+
+  background-position: center;
+
+  position: relative;
+
+  overflow: hidden;
+
+  transition: all .35s ease;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.35);
+}
+
+.feature-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        to top,
+        rgba(15,23,42,.92),
+        rgba(15,23,42,.25)
+    );
+}
+
+.feature-card h3,
+.feature-card p{
+    position:relative;
+    z-index:2;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 35px var(--shadow);
+}
+
+/* ===========================
+   Content
+=========================== */
+
+.content-section{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:0 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+}
+
+/* ===========================
+   Welcome Heading
+=========================== */
+
+.welcome-heading{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    margin-bottom:.6rem;
+
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        var(--accent)
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    animation:fadeSlideIn 1s ease forwards;
+
+    opacity:0;
+}
+
+.content-section p{
+    color:var(--text-secondary);
+    font-size:1.05rem;
+}
+
+/* ===========================
+   Song Grid
+=========================== */
+
+.song-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:24px;
+
+    margin-top:35px;
+
+    width:100%;
+
+    max-width:1100px;
+
+    justify-items:center;
+}
+
+@media(max-width:900px){
+
+.song-list{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.song-list{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes fadeSlideIn{
+
+0%{
+
+transform:translateY(25px);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+/* ===========================
+   Hover Glow
+=========================== */
+
+.welcome-heading:hover{
+
+text-shadow:
+
+0 0 12px rgba(79,70,229,.6),
+
+0 0 22px rgba(6,182,212,.45);
+
+transition:.3s;
+}
+
+/* ===========================
+   Images
+=========================== */
+
+img{
+
+transition:.35s;
+
+}

@@ -1,0 +1,225 @@
+/* ===========================
+   Library Container
+=========================== */
+
+.library {
+    padding: 30px;
+    background: #0F172A;
+    min-height: 100vh;
+    color: white;
+}
+
+.library h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.library-section {
+    margin-bottom: 50px;
+}
+
+.library-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* ===========================
+   Song Cards Grid
+=========================== */
+
+.songs-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* ===========================
+   Playlist Header
+=========================== */
+
+.playlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.create-playlist-btn {
+    background: #1DB954;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.create-playlist-btn:hover {
+    background: #1ed760;
+    transform: scale(1.05);
+}
+
+/* ===========================
+   Playlist Cards
+=========================== */
+
+.playlist-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.playlist-card {
+    background: #1E293B;
+    border-radius: 18px;
+    padding: 22px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.playlist-card:hover {
+    transform: translateY(-6px);
+    border-color: #1DB954;
+    box-shadow: 0 10px 25px rgba(29,185,84,0.25);
+}
+
+.playlist-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.playlist-card p {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+/* ===========================
+   Modal Background
+=========================== */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* ===========================
+   Modal Box
+=========================== */
+
+.playlist-modal {
+    background: #1E293B;
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    animation: popup .25s ease;
+}
+
+@keyframes popup {
+
+    from {
+        transform: scale(.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.playlist-modal h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.playlist-modal input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #334155;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.playlist-modal input::placeholder {
+    color: #CBD5E1;
+}
+
+/* ===========================
+   Modal Buttons
+=========================== */
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.modal-buttons button {
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.modal-buttons button:first-child {
+    background: #475569;
+    color: white;
+}
+
+.modal-buttons button:first-child:hover {
+    background: #64748B;
+}
+
+.modal-buttons button:last-child {
+    background: #1DB954;
+    color: white;
+}
+
+.modal-buttons button:last-child:hover {
+    background: #1ed760;
+}
+
+/* ===========================
+   Empty Messages
+=========================== */
+
+.library p {
+    color: #94A3B8;
+    font-size: 15px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:768px) {
+
+    .library {
+        padding: 20px;
+    }
+
+    .playlist-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .playlist-modal {
+        width: 90%;
+    }
+}

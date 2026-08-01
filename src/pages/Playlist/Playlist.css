@@ -1,0 +1,81 @@
+.playlist-page{
+
+    padding:40px;
+    min-height:100vh;
+    background:#0F172A;
+    color:white;
+
+}
+
+.play-all-btn{
+
+    margin:20px 0;
+
+    background:#1DB954;
+
+    border:none;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.play-all-btn:hover{
+
+    background:#1ed760;
+
+}
+
+.songs-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+.playlist-song{
+
+    position:relative;
+
+}
+
+.remove-song-btn{
+
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    background:#EF4444;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.remove-song-btn:hover{
+
+    background:#DC2626;
+
+}
